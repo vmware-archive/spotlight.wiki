@@ -1,3 +1,3 @@
 Welcome to the spotlight wiki!
 
-Managing the CI Board - Pivotal Singapore
+* [[Managing the CI Board - Pivotal Singapore]]
