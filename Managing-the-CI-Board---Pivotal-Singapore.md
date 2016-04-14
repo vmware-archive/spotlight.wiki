@@ -1,4 +1,3 @@
-#********Managing our CI board (AKA Spotlight)
 Accessing the web interface
 Connect to http://kent-ridge.local:3030/
 
